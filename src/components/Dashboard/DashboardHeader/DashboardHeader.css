@@ -1,0 +1,106 @@
+.notif-dropdown {
+  position: absolute;
+  top: 40px;
+  right: -50px;
+  width: 320px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-divider);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+
+.notif-dd-header {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.notif-dd-body {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.notif-dd-item {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-divider);
+  transition: background-color 0.2s;
+}
+
+.notif-dd-item:hover {
+  background-color: var(--color-surface-offset);
+}
+
+.notif-unread {
+  background-color: rgba(67, 97, 238, 0.03);
+}
+
+.notif-unread .notif-dd-title {
+  font-weight: 700;
+}
+
+.notif-read {
+  opacity: 0.8;
+}
+
+.notif-badge-indicator {
+  width: 8px;
+  height: 8px;
+  top: 8px;
+  right: 0px;
+}
+
+.notif-dd-heading {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.notif-mark-all {
+  font-size: 12px;
+}
+
+.notif-empty {
+  font-size: 13px;
+}
+
+.notif-badge {
+  font-size: 10px;
+}
+
+.notif-dd-time {
+  font-size: 11px;
+}
+
+.notif-dd-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.notif-dd-desc {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.notif-action-btn {
+  font-size: 11px;
+  padding: 2px 8px;
+}
+
+.notif-view-all-btn {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .notif-dropdown {
+    position: fixed;
+    top: 60px;
+    right: 0;
+    left: 0;
+    width: 100%;
+    max-height: calc(100vh - 60px);
+    border-radius: 0;
+    border-left: 0;
+    border-right: 0;
+  }
+}

@@ -1,0 +1,99 @@
+.ro-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.ro-header {
+  margin-bottom: 14px;
+}
+
+.ro-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.ro-body {
+  flex: 1;
+  gap: 16px;
+}
+
+.ro-chart-wrap {
+  width: 100%;
+  height: 200px;
+  position: relative;
+}
+
+.ro-legend {
+  width: 100%;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.ro-legend-item {
+  gap: 8px;
+  font-size: 15px;
+}
+
+.ro-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.ro-legend-name {
+  flex: 1;
+  color: var(--color-text);
+}
+
+.ro-legend-count {
+  font-weight: 600;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.ro-legend-pct {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  min-width: 48px;
+  text-align: right;
+}
+
+.ro-footer {
+  padding-top: 14px;
+  border-top: 1px solid var(--color-divider);
+  margin-top: 14px;
+}
+
+.ro-view-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 500;
+  background: var(--color-surface-offset);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  text-align: center;
+}
+
+.ro-view-btn:hover {
+  background: var(--color-primary-highlight);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ro-tooltip {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  font-size: 15px;
+  box-shadow: var(--shadow-md);
+  color: var(--color-text);
+}

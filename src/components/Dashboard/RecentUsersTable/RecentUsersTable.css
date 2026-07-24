@@ -1,0 +1,275 @@
+.ru-card {
+  padding: 20px;
+}
+
+.ru-header {
+  margin-bottom: 16px;
+}
+
+.ru-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.ru-table-wrap {
+  overflow-x: auto;
+}
+
+.ru-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.ru-table th {
+  text-align: left;
+  padding: 10px 12px;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  font-size: 14px;
+  border-bottom: 1px solid var(--color-divider);
+  white-space: nowrap;
+}
+
+.ru-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--color-divider);
+  color: var(--color-text);
+  vertical-align: middle;
+}
+
+.ru-row {
+  transition: background 0.12s;
+}
+
+.ru-row:hover {
+  background: var(--color-surface-offset);
+}
+
+.ru-row:last-child td {
+  border-bottom: none;
+}
+
+.ru-user-cell {
+  gap: 10px;
+}
+
+.ru-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.ru-av-blue {
+  background: var(--color-blue-highlight);
+  color: var(--color-blue);
+}
+
+.ru-av-purple {
+  background: var(--color-purple-highlight);
+  color: var(--color-purple);
+}
+
+.ru-av-warning {
+  background: var(--color-warning-highlight);
+  color: var(--color-warning);
+}
+
+.ru-av-success {
+  background: var(--color-success-highlight);
+  color: var(--color-success);
+}
+
+.ru-av-primary {
+  background: var(--color-primary-highlight);
+  color: var(--color-primary);
+}
+
+.ru-name {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.ru-email {
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.ru-joined {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.ru-badge {
+  padding: 4px 11px;
+  border-radius: var(--radius-full);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ru-badge-active {
+  background: var(--color-success-highlight);
+  color: var(--color-success);
+}
+
+.ru-badge-pending {
+  background: var(--color-warning-highlight);
+  color: var(--color-warning);
+}
+
+.ru-badge-banned {
+  background: var(--color-error-highlight);
+  color: var(--color-error);
+}
+
+.ru-badge-neutral {
+  background: var(--color-surface-offset-2);
+  color: var(--color-text-muted);
+}
+
+.ru-actions {
+  gap: 6px;
+}
+
+.ru-action-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-md);
+  border: none;
+  background: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: background 0.12s, color 0.12s;
+}
+
+.ru-action-btn:hover {
+  background: var(--color-surface-offset-2);
+  color: var(--color-text);
+}
+
+.ru-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1040;
+}
+
+.ru-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1050;
+  width: 400px;
+  max-width: 90vw;
+}
+
+.ru-modal-avatar {
+  width: 48px;
+  height: 48px;
+  font-size: 18px;
+}
+
+.ru-modal-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.ru-modal-email {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.ru-modal-details {
+  font-size: 0.875rem;
+  color: var(--color-text);
+}
+
+.ru-menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 99;
+}
+
+.ru-context-menu {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  margin-top: 4px;
+  z-index: 100;
+  min-width: 130px;
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-divider);
+  box-shadow: var(--shadow-md, 0 4px 12px rgba(0, 0, 0, 0.12));
+  animation: ruMenuFade 0.12s ease-out;
+}
+
+.ru-context-menu-up {
+  top: auto;
+  bottom: 100%;
+  margin-top: 0;
+  margin-bottom: 4px;
+}
+
+@keyframes ruMenuFade {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.ru-menu-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--color-text);
+  transition: background 0.1s;
+}
+
+.ru-menu-item:hover {
+  background: var(--color-surface-offset);
+}
+
+.ru-menu-item-warning {
+  color: var(--color-warning);
+}
+
+.ru-menu-item-danger {
+  color: var(--color-error);
+}
+
+.form-label-sm {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.form-input {
+  font-size: 0.875rem;
+  border-color: var(--color-divider);
+  color: var(--color-text);
+  background: var(--color-surface);
+}

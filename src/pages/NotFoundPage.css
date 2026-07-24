@@ -1,0 +1,49 @@
+.not-found-root {
+  min-height: 100dvh;
+  padding: 24px;
+  background: var(--color-bg);
+}
+
+.not-found-card {
+  gap: 12px;
+  max-width: 400px;
+}
+
+.not-found-icon {
+  width: 48px;
+  height: 48px;
+  color: var(--color-text-muted);
+  margin-bottom: 8px;
+}
+
+.not-found-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: -0.01em;
+}
+
+.not-found-sub {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.not-found-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+  padding: 12px 26px;
+  border-radius: var(--radius-md);
+  font-size: 16px;
+  font-weight: 600;
+  background: var(--color-primary);
+  color: #fff;
+  transition: background 0.15s;
+}
+
+.not-found-btn:hover {
+  background: var(--color-primary-hover);
+}

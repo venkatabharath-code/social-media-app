@@ -1,0 +1,251 @@
+.reports-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-text-faint);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.reports-table thead tr {
+  border-bottom: 2px solid var(--color-border);
+}
+
+.reports-table th {
+  padding: 16px 24px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  white-space: nowrap;
+  background-color: var(--color-surface);
+}
+
+.reports-table tbody tr {
+  border-bottom: 1px solid var(--color-divider);
+  transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease;
+}
+
+.reports-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.reports-table tbody tr:hover {
+  background-color: var(--color-surface-offset);
+  box-shadow: inset 3px 0 0 var(--color-primary);
+}
+
+.reports-table td {
+  padding: 16px 24px;
+  vertical-align: middle;
+  color: var(--color-text);
+}
+
+.report-id {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.report-reason {
+  font-weight: 400;
+  white-space: nowrap;
+  color: var(--color-text);
+}
+
+.report-user {
+  color: var(--color-text);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.report-date {
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.pill {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+}
+
+.type-post {
+  background-color: #1e3a5f;
+  color: #6baaee;
+}
+.type-comment {
+  background-color: #2a2a4a;
+  color: #8888cc;
+}
+.type-message {
+  background-color: #1a3a3a;
+  color: #4fa8a8;
+}
+.type-profile {
+  background-color: #25303d;
+  color: #6a9ab8;
+}
+
+.severity-high {
+  background-color: #4a1a3a;
+  color: #dd77bb;
+}
+.severity-medium {
+  background-color: #3a2a18;
+  color: #bb8855;
+}
+.severity-low {
+  background-color: var(--color-surface-dynamic);
+  color: var(--color-text-muted);
+}
+
+.status-pending {
+  background-color: #3a2510;
+  color: #c08040;
+}
+.status-resolved {
+  background-color: #1a3a20;
+  color: #5ab870;
+}
+.status-escalated {
+  background-color: #3a1a3a;
+  color: #bb66bb;
+}
+.status-assigned {
+  background-color: #1a2f3a;
+  color: #5aa4b8;
+}
+.status-investigating {
+  background-color: #3a321a;
+  color: #d4a638;
+}
+.action-buttons {
+  gap: 8px;
+}
+.action-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--color-text);
+  opacity: 0.65;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: var(--radius-md);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.action-btn:hover {
+  opacity: 1;
+  background-color: var(--color-surface-offset-2);
+  border-color: var(--color-text-faint);
+  box-shadow: var(--shadow-sm);
+}
+.action-btn:active {
+  background-color: var(--color-surface-dynamic);
+}
+.action-btn:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.no-results {
+  padding: 48px 16px;
+  color: var(--color-text-muted);
+  font-size: 14px;
+}
+
+.table-subtext {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.table-avatar, .table-avatar-placeholder {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.table-avatar-placeholder {
+  background-color: var(--color-surface-dynamic);
+  color: var(--color-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.status-dot.high { background-color: #dd77bb; }
+.status-dot.warning { background-color: #c08040; }
+
+.fw-medium {
+  font-weight: 500;
+}
+
+.table-action-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 4px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 4px 0;
+  min-width: 200px;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+}
+
+.table-action-dropdown button {
+  background: transparent;
+  border: none;
+  color: var(--color-text);
+  padding: 8px 16px;
+  text-align: left;
+  font-size: 13px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background-color 0.15s;
+}
+
+.table-action-dropdown button:hover {
+  background-color: var(--color-surface-offset);
+}
+
+.table-action-dropdown button svg {
+  color: var(--color-text-muted);
+}
+
+.dropdown-divider {
+  height: 1px;
+  background-color: var(--color-border);
+  margin: 4px 0;
+}

@@ -1,0 +1,161 @@
+:root,
+[data-theme="light"] {
+  --color-surface-elevated: #ffffff;
+  --color-border-elevated: #c8c5be;
+}
+
+[data-theme="dark"] {
+  --color-surface-elevated: #242320;
+  --color-border-elevated: #484744;
+}
+
+.sentinel-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+  z-index: 1050;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.sentinel-modal-card {
+  background-color: var(--color-surface-elevated, #242320);
+  border: 1px solid var(--color-border-elevated, #484744);
+  border-radius: var(--radius-xl, 16px);
+  width: 92%;
+  max-width: 480px;
+  box-shadow: 0 24px 56px -10px rgba(0, 0, 0, 0.75), 0 0 0 1px var(--color-border-elevated, #484744);
+  overflow: hidden;
+  animation: sentinel-modal-pop 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  max-height: 85vh;
+}
+
+@keyframes sentinel-modal-pop {
+  0% { transform: scale(0.95); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.sentinel-modal-header {
+  padding: 24px 24px 16px 24px !important;
+  border-bottom: none !important;
+  flex-shrink: 0;
+}
+
+.destructive-icon-wrapper {
+  background-color: rgba(220, 38, 38, 0.12);
+  color: var(--color-error);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 14px;
+  flex-shrink: 0;
+}
+
+.modal-title-container {
+  flex: 1;
+}
+
+.sentinel-modal-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+  line-height: 1.35;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  transition: background-color 0.15s ease, color 0.15s ease;
+  flex-shrink: 0;
+}
+
+.close-btn:hover {
+  background-color: var(--color-surface-offset);
+  color: var(--color-text);
+}
+
+.close-btn:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.sentinel-modal-body {
+  padding: 8px 24px 24px 24px !important;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+  border: none !important;
+}
+
+.sentinel-modal-actions {
+  gap: 10px;
+  padding: 16px 24px !important;
+  background-color: color-mix(in sgb, var(--color-surface-elevated) 96%, var(--color-bg));
+  border-top: 1px solid var(--color-divider) !important;
+  flex-shrink: 0;
+}
+
+.btn-cancel {
+  background-color: transparent;
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  padding: 9px 18px;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, transform 0.15s;
+}
+
+.btn-cancel:hover {
+  background-color: var(--color-surface-offset);
+  border-color: var(--color-text-muted);
+  transform: translateY(-1px);
+}
+
+.btn-confirm {
+  border: none;
+  padding: 9px 18px;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.15s, transform 0.15s, box-shadow 0.15s;
+}
+
+.btn-confirm:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-hover, #0c4e54);
+}
+
+.btn-destructive {
+  background-color: var(--color-error);
+}
+
+.btn-destructive:hover {
+  background-color: #832063;
+}
